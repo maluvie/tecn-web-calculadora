@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --cinza-mostrador: #636463;
+    --cinza-teclas: #F1F1F1;
+    --laranja-teclas: #FB8130;
+    --branco: #FFFFFF;
+    --preto: #1B1B1B;
+    --bordas: #988B81;
+    --fonte-principal: "Inter", sans-serif;
+}
+
+.calculadora__corpo {
+    width: 350px;
+    height: 600px;
+    font-family: var(--fonte-principal);
+    font-size: 15px;
+    display: grid;
+    grid-template-rows: 25% 15% 15% 15% 15% 15%;
+    grid-template-columns: 25% 25% 25% 25%;
+}
+
+.box {
+    text-align: center;
+    font-size: 30px;
+    padding: 1em;
+}
+
+.mostrador {
+    font-size: 55px;
+    text-align: right;
+    padding: 0.5em 0.5em 2em 4em;
+    background-color: var(--cinza-mostrador);
+    color: var(--branco);
+    grid-column: 1/5;
+    font-weight: 500;
+}
+
+.numero {
+    border: 1.5px solid var(--bordas);
+    background-color: var(--cinza-teclas);
+    color: var(--preto);
+    font-weight: 500;
+}
+
+.ac {
+    grid-column: 1/4;
+}
+
+.zero {
+    grid-column: 1/3;
+}
+
+.simbolo {
+    border: 1.5px solid var(--bordas);
+    background-color: var(--laranja-teclas);
+    color: var(--branco);
+    font-weight: 500;
+}
